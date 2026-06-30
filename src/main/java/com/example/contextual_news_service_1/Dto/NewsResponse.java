@@ -10,6 +10,7 @@ import java.util.List;
 @Builder
 public class NewsResponse {
 
+    private String id;
     private String title;
     private String description;
     private String url;
